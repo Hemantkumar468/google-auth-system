@@ -11,7 +11,6 @@ export default function RootLayout({
   return (
 
     <GoogleOAuthProvider clientId="687399893449-7sjvg2nhjeqjis3cgj0mrnmh4glp9duv.apps.googleusercontent.com">
-
       <html lang="en">
         <body>{children}</body>
       </html>
