@@ -8,7 +8,7 @@ const authRoutes = require("./routes/auth");
 const app = express();
 
 app.use(cors({
-  origin: "https://google-auth-system-rmra.vercel.app/",
+  origin: ["http://localhost:3000", "https://google-auth-system-rmra.vercel.app"],
   methods: ["GET", "POST", "PUT", "DELETE"],
   credentials: true
 }));
