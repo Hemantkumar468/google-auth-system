@@ -12,12 +12,11 @@ export default function Home() {
 
     try{
 
-      const res = await axios.post(
-         "https://google-auth-system-hgcx.onrender.com/auth/google",
-        {
-          token:credentialResponse.credential
-        }
-      );
+      // Aise likhein (End mein slash na lagayein)
+const res = await axios.post(
+  "https://google-auth-system-hgcx.onrender.com/auth/google", 
+  { token: credentialResponse.credential }
+);
 
       localStorage.setItem("token",res.data.token);
 
