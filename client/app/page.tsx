@@ -13,7 +13,7 @@ export default function Home() {
     try{
 
       const res = await axios.post(
-        "http://localhost:5000/auth/google",
+         "https://google-auth-system-hgcx.onrender.com/auth/google",
         {
           token:credentialResponse.credential
         }
